@@ -1,0 +1,41 @@
+.product-details {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #1e1e1e;
+  border-radius: 12px;
+}
+
+.product-details img {
+  width: 350px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-info h1 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.product-info p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.product-info button {
+  margin-top: 15px;
+  padding: 9px 18px;
+  border: none;
+  border-radius: 6px;
+  background: white;
+  color: black;
+  cursor: pointer;
+}
